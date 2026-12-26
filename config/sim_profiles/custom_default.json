@@ -1,0 +1,14 @@
+{
+  "name": "custom_default",
+  "display_name": "Virtual Test Carrier (US)",
+  "mcc_mnc": "310260",
+  "country_iso": "us",
+  "operator_name": "T-Mobile",
+  "spn": "AndroidSim Virtual",
+  "iccid": "8901260000000000001",
+  "imsi": "310260000000001",
+  "phone_number": "+15555215554",
+  "network_type": "5g",
+  "signal_asu": 31,
+  "roaming": false
+}

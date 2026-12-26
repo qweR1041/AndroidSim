@@ -1,0 +1,82 @@
+{
+  "avd_name": "AndroidSim_Phone",
+  "target_serial": "",
+  "system_image": "system-images;android-34;google_apis;x86_64",
+  "device_profile": "pixel_6",
+  "sdk_root": "sdk",
+  "runtime_home": "runtime",
+  "adb_path": "",
+  "shared_dir": "shared",
+  "android_shared_dir": "/sdcard/AndroidSimShared",
+  "console_port": 5554,
+  "adb_port": 5555,
+  "hardware": {
+    "ram_mb": 8192,
+    "cores": 6,
+    "vm_heap_mb": 576,
+    "cache_partition_mb": 512,
+    "screen_width": 720,
+    "screen_height": 1600,
+    "screen_dpi": 320,
+    "gpu_mode": "host",
+    "gl_transport": "asg",
+    "accel_mode": "auto",
+    "data_partition_mb": 12288,
+    "performance_tuning": true,
+    "boost_host_priority": true
+  },
+  "locale": {
+    "timezone": "Asia/Shanghai",
+    "language": "zh",
+    "country": "CN",
+    "use_24_hour": true,
+    "auto_apply_on_boot": true
+  },
+  "environment": {
+    "virtual_camera": true,
+    "gps_enabled": true,
+    "location_city": "beijing",
+    "longitude": 116.3974,
+    "latitude": 39.9093,
+    "altitude": 44.0,
+    "battery_level": 86,
+    "battery_charging": false,
+    "show_soft_keyboard": true
+  },
+  "sandbox": {
+    "isolated_avd_home": true,
+    "ephemeral_snapshot": false,
+    "wipe_data_on_start": false,
+    "disable_clipboard_sharing": true,
+    "disable_host_audio": false,
+    "disable_host_camera": true,
+    "bind_localhost_only": true,
+    "max_shared_file_mb": 512,
+    "blocked_extensions": [".exe", ".bat", ".cmd", ".ps1", ".vbs", ".msi", ".dll", ".scr"]
+  },
+  "network": {
+    "mode": "direct_nat",
+    "use_host_gateway": true,
+    "auto_detect_dns": true,
+    "auto_detect_proxy": false,
+    "disable_ipv6": true,
+    "auto_repair_captive_portal": true,
+    "custom_dns_servers": ["223.5.5.5", "119.29.29.29", "8.8.8.8"],
+    "http_proxy": "",
+    "wifi_tap_interface": "AndroidSimTAP",
+    "usb_wifi_vid_pid": "",
+    "speed": "5g",
+    "delay": "none"
+  },
+  "sim": {
+    "mode": "hybrid",
+    "default_profile": "china_mobile",
+    "auto_sync_physical_pcsc": true,
+    "physical_poll_interval_sec": 3.0
+  },
+  "api": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "api_token": ""
+  }
+}

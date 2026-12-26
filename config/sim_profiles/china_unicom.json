@@ -1,0 +1,14 @@
+{
+  "name": "china_unicom",
+  "display_name": "中国联通 (China Unicom)",
+  "mcc_mnc": "46001",
+  "country_iso": "cn",
+  "operator_name": "CHN-UNICOM",
+  "spn": "中国联通",
+  "iccid": "89860119800001234567",
+  "imsi": "460011234567890",
+  "phone_number": "+8613000130000",
+  "network_type": "5g",
+  "signal_asu": 30,
+  "roaming": false
+}

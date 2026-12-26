@@ -1,0 +1,14 @@
+{
+  "name": "china_mobile",
+  "display_name": "中国移动 (China Mobile)",
+  "mcc_mnc": "46000",
+  "country_iso": "cn",
+  "operator_name": "CMCC",
+  "spn": "中国移动",
+  "iccid": "89860072192000123456",
+  "imsi": "460001234567890",
+  "phone_number": "+8613800138000",
+  "network_type": "5g",
+  "signal_asu": 31,
+  "roaming": false
+}

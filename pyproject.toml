@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "androidsim"
+version = "0.2.0"
+description = "Sandboxed Windows 11 Android Phone Emulator & Agent Automation Platform (60FPS Desktop GUI, Hybrid Virtual/PC-SC SIM, Shared Folder, HTTP/WS API & FastMCP)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "qweR1041"}
+]
+keywords = ["android", "emulator", "windows11", "whpx", "mcp", "ai-agent", "automation", "virtual-sim", "pcsc"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "pydantic>=2.0",
+    "uvicorn>=0.29",
+    "starlette>=0.37",
+    "websockets>=12.0",
+    "pillow>=10.0",
+    "watchdog>=4.0",
+    "mcp>=1.0",
+    "httpx>=0.27",
+    "PyQt5>=5.15",
+]
+
+[project.urls]
+Homepage = "https://github.com/qweR1041/AndroidSim"
+Repository = "https://github.com/qweR1041/AndroidSim"
+Documentation = "https://github.com/qweR1041/AndroidSim/blob/main/AGENT_DOCS.md"
+
+[project.scripts]
+androidsim = "androidsim.cli:main"
+androidsim-api = "androidsim.api.server:run_cli"
+androidsim-mcp = "androidsim.mcp.server:run_cli"
+androidsim-gui = "androidsim.gui.main_window:launch_gui"
+
+[tool.setuptools.packages.find]
+where = ["src"]

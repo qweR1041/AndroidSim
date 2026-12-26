@@ -1,0 +1,14 @@
+{
+  "name": "china_telecom",
+  "display_name": "中国电信 (China Telecom)",
+  "mcc_mnc": "46003",
+  "country_iso": "cn",
+  "operator_name": "CHN-CT",
+  "spn": "中国电信",
+  "iccid": "89860319800001234567",
+  "imsi": "460031234567890",
+  "phone_number": "+8618900189000",
+  "network_type": "5g",
+  "signal_asu": 30,
+  "roaming": false
+}

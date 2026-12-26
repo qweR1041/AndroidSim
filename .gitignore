@@ -1,0 +1,40 @@
+# Android SDK & Isolated AVD Runtime (downloaded/generated locally)
+sdk/
+runtime/
+
+# Shared folder user transfers (keep README.txt template only)
+shared/*
+!shared/README.txt
+
+# Android packages & media
+*.apk
+*.apks
+*.xapk
+*.log
+
+# Python bytecode & packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+src/*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
